@@ -1,0 +1,17 @@
+@model Academico.Models.Aluno
+@{ ViewData["Title"] = "Detalhes"; }
+<h1>Detalhes</h1>
+<hr />
+<dl class="row">
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Nome)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Nome)</dd>
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Email)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Email)</dd>
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Telefone)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Telefone)</dd>
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Endereco)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Endereco)</dd>
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Complemento)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Complemento)</dd>
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Bairro)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Bairro)</dd>
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Municipio)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Municipio)</dd>
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Uf)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Uf)</dd>
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Cep)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Cep)</dd>
+</dl>
+<a asp-action="Edit" asp-route-id="@Model.AlunoID">Editar</a> |
+<a asp-action="Index">Voltar</a>

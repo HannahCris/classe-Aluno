@@ -1,0 +1,14 @@
+@model Academico.Models.Instituicao
+@{ ViewData["Title"] = "Excluir"; }
+<h1>Excluir</h1>
+<h4>Tem certeza de que deseja excluir este registro?</h4>
+<hr />
+<dl class="row">
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Nome)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Nome)</dd>
+  <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Endereco)</dt><dd class="col-sm-9">@Html.DisplayFor(m => m.Endereco)</dd>
+</dl>
+<form asp-action="Delete">
+  <input type="hidden" asp-for="InstituicaoID" />
+  <button type="submit" class="btn btn-danger">Excluir</button>
+  <a asp-action="Index" class="btn btn-link">Cancelar</a>
+</form>
